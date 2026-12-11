@@ -20,11 +20,18 @@
 #define SYM_L 2
 #define MED_L 3
 
+&lt {
+    quick-tap-ms = <100>;
+    global-quick-tap;
+    flavor = "tap-preferred";
+    tapping-term-ms = <220>;
+};
+
 &mt {
     quick-tap-ms = <100>;
     global-quick-tap;
     flavor = "tap-preferred";
-    tapping-term-ms = <170>;
+    tapping-term-ms = <220>;
 };
 
 / {
@@ -32,38 +39,38 @@
         compatible = "zmk,combos";
 
         combo_bt0 {
-            timeout-ms = <50>;
+            timeout-ms = <100>;
             key-positions = <0 20>;
             bindings = <&bt BT_SEL 0>;
             layers = <0>;
         };
         combo_bt1 {
-            timeout-ms = <50>;
+            timeout-ms = <100>;
             key-positions = <1 20>;
             bindings = <&bt BT_SEL 1>;
             layers = <0>;
         };
         combo_bt2 {
-            timeout-ms = <50>;
+            timeout-ms = <100>;
             key-positions = <2 20>;
             bindings = <&bt BT_SEL 2>;
             layers = <0>;
         };
         combo_bt3 {
-            timeout-ms = <50>;
+            timeout-ms = <100>;
             key-positions = <3 20>;
             bindings = <&bt BT_SEL 3>;
             layers = <0>;
         };
         combo_bt4 {
-            timeout-ms = <50>;
-            key-positions = <3 20>;
+            timeout-ms = <100>;
+            key-positions = <4 20>;
             bindings = <&bt BT_SEL 4>;
             layers = <0>;
         };
         combo_btc {
-            timeout-ms = <50>;
-            key-positions = <4 20>;
+            timeout-ms = <100>;
+            key-positions = <20 25>;
             bindings = <&bt BT_CLR>;
             layers = <0>;
         };
