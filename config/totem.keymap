@@ -22,16 +22,14 @@
 
 &lt {
     quick-tap-ms = <100>;
-    global-quick-tap;
-    flavor = "tap-preferred";
-    tapping-term-ms = <220>;
+    flavor = "hold-preferred";
+    tapping-term-ms = <180>;
 };
 
 &mt {
     quick-tap-ms = <100>;
-    global-quick-tap;
-    flavor = "tap-preferred";
-    tapping-term-ms = <220>;
+    flavor = "hold-preferred";
+    tapping-term-ms = <180>;
 };
 
 / {
