@@ -94,7 +94,7 @@
             //                                     ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛   ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
             bindings = <
                             &kp MINUS   &kp Y       &kp O       &kp U       &kp B           &kp V        &kp R       &kp D       &kp W      &kp UNDER
-                            &mt LGUI C  &mt LALT I  &mt LSHFT E &mt LCTRL A &mt GLOBE G     &mt GLOBE P  &mt RCTRL N &mt RSHFT T &mt RALT S &mt RGUI M
+                            &mt LGUI C  &mt LALT I  &mt LCTRL E &mt LSHFT A &mt GLOBE G     &mt GLOBE P  &mt RSHFT N &mt RCTRL T &mt RALT S &mt RGUI M
                 &kp MINUS   &kp Z       &kp X       &kp J       &kp K       &kp BSPC        &kp TAB      &kp H       &kp L       &kp F      &kp Q       &kp UNDER
                                                     &kp LSHFT   &kp SPACE   &mo NUM_L       &mo SYM_L    &kp ENTER   &kp RCTRL
             >;
@@ -117,7 +117,7 @@
             //                                     ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛   ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
             bindings = <
                             &kp N1      &kp N2      &kp N3      &kp N4      &kp N5          &kp N6      &kp N7      &kp N8      &kp N9      &kp N0
-                  &mt LGUI MINUS &mt LALT ESC &mt LSHFT GRAVE &mt LCTRL SQT &kp COMMA       &kp PERIOD  &mt RCTRL DQT &mt RSHFT HASH &mt RALT DOLLAR &mt RGUI AT
+                  &mt LGUI MINUS &mt LALT ESC &mt LCTRL GRAVE &mt LSHFT SQT &kp COMMA       &kp PERIOD  &mt RSHFT DQT &mt RCTRL HASH &mt RALT DOLLAR &mt RGUI AT
                 &none       &kp SPACE   &kp LANG1   &none       &kp QMARK   &kp BSPC        &kp TAB     &kp EXCL    &none       &kp LANG2   &kp DEL     &none
                                                     &none       &trans      &trans          &mo MED_L   &kp ENTER   &none
             >;
@@ -140,7 +140,7 @@
             //                                     ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛   ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
             bindings = <
                             &kp PIPE    &kp EQUAL   &kp TILDE   &kp PLUS    &kp LT          &kp GT      &kp CARET   &kp AMPS    &kp PRCNT   &kp ASTRK
-                  &mt LGUI BSLH &mt LALT LBKT &mt LSHFT LBRC &mt LCTRL LPAR &kp SEMI        &kp COLON &mt RCTRL RPAR &mt RSHFT RBRC &mt RALT RBKT &mt RGUI SLASH
+                  &mt LGUI BSLH &mt LALT LBKT &mt LCTRL LBRC &mt LSHFT LPAR &kp SEMI        &kp COLON &mt RSHFT RPAR &mt RCTRL RBRC &mt RALT RBKT &mt RGUI SLASH
                 &none       &kp ENTER   &kp HOME    &kp DOWN    &kp UP      &kp BSPC        &kp TAB     &kp LEFT    &kp RIGHT   &kp END     &kp DEL     &none
                                                     &none       &kp SPACE   &mo MED_L       &trans      &trans      &none
             >;
