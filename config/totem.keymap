@@ -36,12 +36,18 @@
     combos {
         compatible = "zmk,combos";
 
-        // combo_nl {
-        //     timeout-ms = <75>;
-        //     key-positions = <33 36>;
-        //     bindings = <&kp ENTER>;
-        //     layers = <0>;
-        // };
+        combo_bs {
+             timeout-ms = <70>;
+             key-positions = <23 24>;
+             bindings = <&kp BSPC>;
+             layers = <0 1 2>;
+        };
+        combo_del {
+             timeout-ms = <70>;
+             key-positions = <27 28>;
+             bindings = <&kp DEL>;
+             layers = <0 1 2>;
+        };
         combo_bt0 {
             timeout-ms = <100>;
             key-positions = <0 20>;
@@ -94,15 +100,15 @@
             //             ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫   ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫
             //             ┃     C     ┃     I     ┃     E     ┃     A     ┃     G     ┃   ┃     H     ┃     N     ┃     T     ┃     S     ┃     M     ┃
             // ┏━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫   ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┓
-            // ┃     -     ┃     Z     ┃     X     ┃     J     ┃     K     ┃    BSPC   ┃   ┃    TAB    ┃     H     ┃     L     ┃     F     ┃     Q     ┃     _     ┃
+            // ┃     -     ┃     Z     ┃     X     ┃     J     ┃     K     ┃    TAB    ┃   ┃   ENTER   ┃     H     ┃     L     ┃     F     ┃     Q     ┃     _     ┃
             // ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫   ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
-            //                                     ┃   ENTER   ┃   SHIFT   ┃   (num)   ┃   ┃   (sym)   ┃   SPACE   ┃  CONTROL  ┃
+            //                                     ┃    BSPC   ┃   SHIFT   ┃   (num)   ┃   ┃   (sym)   ┃   SPACE   ┃    DEL    ┃
             //                                     ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛   ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
             bindings = <
                             &kp MINUS   &kp Y       &kp O       &kp U       &kp B           &kp V        &kp R       &kp D       &kp W      &kp UNDER
                             &mt LGUI C  &mt LALT I  &mt LCTRL E &mt LSHFT A &mt GLOBE G     &mt GLOBE P  &mt RSHFT N &mt RCTRL T &mt RALT S &mt RGUI M
-                &kp MINUS   &kp Z       &kp X       &kp J       &kp K       &kp BSPC        &kp TAB      &kp H       &kp L       &kp F      &kp Q       &kp UNDER
-                                                    &kp ENTER   &kp LSHFT   &mo NUM_L       &mo SYM_L    &kp SPACE   &kp RCTRL
+                &kp MINUS   &kp Z       &kp X       &kp J       &kp K       &kp TAB         &kp ENTER    &kp H       &kp L       &kp F      &kp Q       &kp UNDER
+                                                    &kp BSPC    &kp LSHFT   &mo NUM_L       &mo SYM_L    &kp SPACE   &kp DEL
             >;
         };
 
@@ -117,15 +123,15 @@
             //             ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫   ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫
             //             ┃     -     ┃    ESC    ┃     `     ┃     '     ┃     ,     ┃   ┃     .     ┃     "     ┃     #     ┃     $     ┃     @     ┃
             // ┏━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫   ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┓
-            // ┃           ┃   SPACE   ┃   LANG1   ┃           ┃     ?     ┃    BSPC   ┃   ┃    TAB    ┃     !     ┃           ┃   LANG2   ┃    DEL    ┃           ┃
+            // ┃           ┃   SPACE   ┃   LANG1   ┃           ┃     ?     ┃    TAB    ┃   ┃   ENTER   ┃     !     ┃           ┃   LANG2   ┃    DEL    ┃           ┃
             // ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫   ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
-            //                                     ┃           ┃           ┃           ┃   ┃   (med)   ┃   SPACE   ┃   ENTER   ┃
+            //                                     ┃           ┃           ┃           ┃   ┃   (med)   ┃   SPACE   ┃           ┃
             //                                     ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛   ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
             bindings = <
                             &kp N1      &kp N2      &kp N3      &kp N4      &kp N5          &kp N6      &kp N7      &kp N8      &kp N9      &kp N0
                   &mt LGUI MINUS &mt LALT ESC &mt LCTRL GRAVE &mt LSHFT SQT &kp COMMA       &kp PERIOD  &mt RSHFT DQT &mt RCTRL HASH &mt RALT DOLLAR &mt RGUI AT
-                &none       &kp SPACE   &kp LANG1   &none       &kp QMARK   &kp BSPC        &kp TAB     &kp EXCL    &none       &kp LANG2   &kp DEL     &none
-                                                    &none       &none       &trans          &mo MED_L   &kp SPACE   &kp ENTER
+                &none       &kp SPACE   &kp LANG1   &none       &kp QMARK   &kp TAB         &kp ENTER   &kp EXCL    &none       &kp LANG2   &kp DEL     &none
+                                                    &none       &none       &mo NUM_L       &mo MED_L   &kp SPACE   &none
             >;
         };
 
@@ -140,15 +146,15 @@
             //             ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫   ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫
             //             ┃     \     ┃     [     ┃     {     ┃     (     ┃     ;     ┃   ┃     :     ┃     )     ┃     }     ┃     ]     ┃     /     ┃
             // ┏━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫   ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┓
-            // ┃           ┃   ENTER   ┃   HOME    ┃    DOWN   ┃     UP    ┃    BSPC   ┃   ┃    TAB    ┃    LEFT   ┃   RIGHT   ┃    END    ┃    DEL    ┃           ┃
+            // ┃           ┃           ┃   HOME    ┃    DOWN   ┃     UP    ┃    TAB    ┃   ┃   ENTER   ┃    LEFT   ┃   RIGHT   ┃    END    ┃    DEL    ┃           ┃
             // ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫   ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
-            //                                     ┃   ENTER   ┃   SPACE   ┃   (med)   ┃   ┃           ┃           ┃           ┃
+            //                                     ┃           ┃   SPACE   ┃   (med)   ┃   ┃           ┃           ┃           ┃
             //                                     ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛   ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
             bindings = <
                             &kp PIPE    &kp EQUAL   &kp TILDE   &kp PLUS    &kp LT          &kp GT      &kp CARET   &kp AMPS    &kp PRCNT   &kp ASTRK
                   &mt LGUI BSLH &mt LALT LBKT &mt LCTRL LBRC &mt LSHFT LPAR &kp SEMI        &kp COLON &mt RSHFT RPAR &mt RCTRL RBRC &mt RALT RBKT &mt RGUI SLASH
-                &none       &kp ENTER   &kp HOME    &kp DOWN    &kp UP      &kp BSPC        &kp TAB     &kp LEFT    &kp RIGHT   &kp END     &kp DEL     &none
-                                                    &kp ENTER   &kp SPACE   &mo MED_L       &trans      &none       &none
+                &none       &kp ENTER   &kp HOME    &kp DOWN    &kp UP      &kp TAB         &kp ENTER   &kp LEFT    &kp RIGHT   &kp END     &kp DEL     &none
+                                                    &none       &kp SPACE   &mo MED_L       &mo SYM_L   &none       &none
             >;
         };
 
