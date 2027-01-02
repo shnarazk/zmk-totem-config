@@ -36,12 +36,12 @@
     combos {
         compatible = "zmk,combos";
 
-        combo_nl {
-            timeout-ms = <75>;
-            key-positions = <33 36>;
-            bindings = <&kp ENTER>;
-            layers = <0>;
-        };
+        // combo_nl {
+        //     timeout-ms = <75>;
+        //     key-positions = <33 36>;
+        //     bindings = <&kp ENTER>;
+        //     layers = <0>;
+        // };
         combo_bt0 {
             timeout-ms = <100>;
             key-positions = <0 20>;
