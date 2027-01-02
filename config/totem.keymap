@@ -123,14 +123,14 @@
             //             ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫   ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫
             //             ┃     -     ┃    ESC    ┃     `     ┃     '     ┃     ,     ┃   ┃     .     ┃     "     ┃     #     ┃     $     ┃     @     ┃
             // ┏━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫   ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┓
-            // ┃   BSPC    ┃           ┃   LANG1   ┃           ┃     ?     ┃    TAB    ┃   ┃   ENTER   ┃     !     ┃           ┃   LANG2   ┃           ┃    DEL    ┃
+            // ┃   BSPC    ┃   BSPC    ┃   LANG1   ┃           ┃     ?     ┃    TAB    ┃   ┃   ENTER   ┃     !     ┃           ┃   LANG2   ┃    DEL    ┃    DEL    ┃
             // ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫   ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
             //                                     ┃           ┃           ┃           ┃   ┃   (med)   ┃   SPACE   ┃   BSPC    ┃
             //                                     ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛   ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
             bindings = <
                             &kp N1      &kp N2      &kp N3      &kp N4      &kp N5          &kp N6      &kp N7      &kp N8      &kp N9      &kp N0
                   &mt LGUI MINUS &mt LALT ESC &mt LCTRL GRAVE &mt LSHFT SQT &kp COMMA       &kp PERIOD  &mt RSHFT DQT &mt RCTRL HASH &mt RALT DOLLAR &mt RGUI AT
-                &kp BSPC    &none       &kp LANG1   &none       &kp QMARK   &kp TAB         &kp ENTER   &kp EXCL    &none       &kp LANG2   &none       &kp DEL
+                &kp BSPC    &kp BSPC    &kp LANG1   &none       &kp QMARK   &kp TAB         &kp ENTER   &kp EXCL    &none       &kp LANG2   &kp DEL     &kp DEL
                                                     &none       &none       &mo NUM_L       &mo MED_L   &kp SPACE   &kp BSPC
             >;
         };
@@ -146,14 +146,14 @@
             //             ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫   ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫
             //             ┃     \     ┃     [     ┃     {     ┃     (     ┃     ;     ┃   ┃     :     ┃     )     ┃     }     ┃     ]     ┃     /     ┃
             // ┏━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫   ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┓
-            // ┃   BSPC    ┃           ┃   HOME    ┃    DOWN   ┃     UP    ┃    TAB    ┃   ┃   ENTER   ┃    LEFT   ┃   RIGHT   ┃    END    ┃           ┃    DEL    ┃
+            // ┃   BSPC    ┃    BSPC   ┃   HOME    ┃    DOWN   ┃     UP    ┃    TAB    ┃   ┃   ENTER   ┃    LEFT   ┃   RIGHT   ┃    END    ┃    DEL    ┃    DEL    ┃
             // ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫   ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
             //                                     ┃    BSPC   ┃   SPACE   ┃   (med)   ┃   ┃           ┃           ┃           ┃
             //                                     ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛   ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
             bindings = <
                             &kp PIPE    &kp EQUAL   &kp TILDE   &kp PLUS    &kp LT          &kp GT      &kp CARET   &kp AMPS    &kp PRCNT   &kp ASTRK
                   &mt LGUI BSLH &mt LALT LBKT &mt LCTRL LBRC &mt LSHFT LPAR &kp SEMI        &kp COLON &mt RSHFT RPAR &mt RCTRL RBRC &mt RALT RBKT &mt RGUI SLASH
-                &kp BSPC    &none       &kp HOME    &kp DOWN    &kp UP      &kp TAB         &kp ENTER   &kp LEFT    &kp RIGHT   &kp END     &none       &kp DEL
+                &kp BSPC    &kp BSPC    &kp HOME    &kp DOWN    &kp UP      &kp TAB         &kp ENTER   &kp LEFT    &kp RIGHT   &kp END     &kp DEL     &kp DEL
                                                     &kp BSPC    &kp SPACE   &mo MED_L       &mo SYM_L   &none       &none
             >;
         };
